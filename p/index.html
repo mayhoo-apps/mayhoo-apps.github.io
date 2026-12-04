@@ -40,21 +40,24 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:15px}
 <footer>Mayhoo Puzzles · <a href="/privacy/">Privacy</a></footer>
 </div>
 <script>
-// Shared links look like /p/?g=stitch&s=10&n=1(&t=2). Only known games and plain numbers are used.
+// Shared links look like /p/?g=stitch&s=10&n=1(&t=2); t=1 is B&W, 2 is Color. Only known games and plain numbers are used.
 var GAMES={stitch:"Stitchwork",tracks:"Tracks",circuits:"Circuits",pipes:"Pipes",acorns:"Acorns",flight:"Flight",escapelot:"Escape the Lot",lotescape:"Gridlock",hootdoku:"HootDoku"};
 var q=new URLSearchParams(location.search);
 function num(k,lo,hi){var v=q.get(k);if(!/^\d{1,5}$/.test(v||""))return 0;v=parseInt(v,10);return v>=lo&&v<=hi?v:0;}
-var g=q.get("g"),s=num("s",4,20),n=num("n",1,99999),t=num("t",1,4);
+var g=q.get("g"),s=num("s",4,20)||(g==="stitch"?num("s",1000,9999):0),n=num("n",1,99999),t=num("t",1,4);
+// A tall Stitchwork board is width×100+height: 1520 is 15×20.
+var dims=s>=100?Math.floor(s/100)+"×"+(s%100):s+"×"+s;
+var kind=t===1?"B&W":"Color";
 if(GAMES.hasOwnProperty(g)&&s&&n){
   var name=GAMES[g];
-  document.getElementById("what").textContent=name+" "+s+"×"+s+" · Puzzle #"+n;
+  document.getElementById("what").textContent=name+" "+dims+" · Puzzle #"+n;
   document.title=name+" puzzle #"+n+" · Mayhoo";
-  if(g==="stitch"&&t)document.getElementById("sub").textContent=(t===1?"One thread":t+" threads")+". Someone shared it with you.";
+  if(g==="stitch"&&t)document.getElementById("sub").textContent=kind+" puzzle. Someone shared it with you.";
   var params="g="+g+"&s="+s+"&n="+n+(g==="stitch"&&t?"&t="+t:"");
   var play="https://play.google.com/store/apps/details?id=com.mayhoo.puzzles";
   // Android: open the app, or the Play listing if it isn't installed.
   document.getElementById("open").href="intent://puzzles/?"+params+"#Intent;scheme=mayhoo;package=com.mayhoo.puzzles;S.browser_fallback_url="+encodeURIComponent(play)+";end";
-  document.getElementById("how").textContent="No app yet? In Mayhoo Puzzles, pick "+name+" at "+s+"×"+s+(g==="stitch"&&t?" ("+(t===1?"One thread":t+" threads")+")":"")+", choose Puzzle number in the size list, and enter "+n+".";
+  document.getElementById("how").textContent="No app yet? In Mayhoo Puzzles, pick "+name+" at "+dims+(g==="stitch"&&t?" "+kind:"")+", choose Puzzle number in the size list, and enter "+n+".";
 }else{
   document.getElementById("open").href="intent://puzzles/#Intent;scheme=mayhoo;package=com.mayhoo.puzzles;end";
 }
