@@ -1,0 +1,1 @@
+import{tubes as t,pack as i,unpack as a}from"./stacks.js";onmessage=l=>{const e=l.data;let o=null;if(e.op==="tubes")o=i(t(e.mode,e.level,1));else if(e.op==="solve"){const s=a(e.board).solve(e.limit||25e4);o=s?s.slice(0,1):null}postMessage({id:e.id,out:o})};
