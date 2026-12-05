@@ -1,0 +1,2 @@
+import{Trie as n,moves as p,choose as d}from"./wwlogic.js";const a=async e=>(await(await fetch(`data/words/${e}.txt`)).text()).split(`
+`).map(t=>t.trim()).filter(t=>t),h=(async()=>{const[e,t,s,o]=await Promise.all([a("common"),a("short_common"),a("accepted"),a("short")]);return{trie:new n([...e,...t]),dict:new Set([...s,...o])}})();onmessage=async e=>{const{id:t,op:s,g:o,rack:c,sharp:m}=e.data,{trie:r,dict:i}=await h;if(s==="warm"){postMessage({id:t});return}postMessage(s==="choose"?{id:t,move:d(o,c,m,r,i)}:{id:t,moves:p(o,c,r,i).slice(0,3)})};

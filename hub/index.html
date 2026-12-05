@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Mayhoo</title>
+<meta name="description" content="Free games, no ads, play offline.">
+<meta name="theme-color" content="#1F2233">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mayhoo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=0.11.202612042315">
+</head>
+<body>
+<!-- The Hub: every Mayhoo app, with the ones that run here first. -->
+<section id="hub" class="screen page">
+  <header class="hub-head">
+    <img class="hub-owl" src="img/owl.svg" alt="">
+    <div>
+      <div class="wordmark">mayhoo</div>
+      <div class="tagline">Free games · No ads · Play offline</div>
+    </div>
+  </header>
+
+  <div id="install" class="install" hidden>
+    <b>Put Mayhoo on your Home Screen.</b>
+    Tap <span class="share-icon" aria-label="Share"></span> Share, then <b>Add to Home Screen</b>.
+    It opens like an app, works offline and updates itself.
+  </div>
+
+  <div id="update" class="update" hidden>
+    <span>A new version is ready.</span>
+    <button id="update-go" class="gold">Update</button>
+  </div>
+
+  <h2 class="section">Play on this device</h2>
+  <div class="tiles" id="tiles-web"></div>
+
+  <h2 class="section">On Android for now</h2>
+  <div class="tiles" id="tiles-android"></div>
+
+  <footer class="hub-foot">
+    <div id="version"></div>
+    <button id="check" class="plain">Check for updates</button>
+    <div id="check-note"></div>
+  </footer>
+</section>
+
+<!-- An app's menu: its games as tiles (only Solitaire so far). -->
+<section id="menu" class="screen page" hidden>
+  <header class="menu-head">
+    <button class="back" id="m-back" aria-label="Back to the Hub"><img src="img/owl.svg" alt=""></button>
+    <div class="menu-title" id="m-title"></div>
+  </header>
+  <div class="tagline menu-tag">Free games · No ads · Play offline</div>
+  <div class="tiles games" id="m-tiles"></div>
+  <div class="sheet" id="m-cal" hidden>
+    <div class="card-box">
+      <div class="box-title" id="m-caltitle">Daily HootDoku</div>
+      <div class="stats" id="m-calnote">Filled = solved that day · Ring = solved later · Tap a day to play it</div>
+      <div class="cal-head"><button class="plain" id="m-calprev">‹</button><div id="m-calmonth"></div><button class="plain" id="m-calnext">›</button></div>
+      <div class="cal" id="m-calgrid"></div>
+      <button class="gold wide" id="m-calclose">Close</button>
+    </div>
+  </div>
+</section>
+
+<!-- One game screen, shared by every game: title strip, table, Hootie and the buttons. -->
+<section id="game" class="screen game" hidden>
+  <div class="strip">
+    <button class="back" id="g-back" aria-label="Back to the menu">‹</button>
+    <div class="title" id="g-title"></div>
+    <button class="help" id="g-help" aria-label="How to play">?</button>
+  </div>
+  <div class="table" id="g-table"></div>
+  <div class="tip" id="g-tip" hidden>
+    <img src="img/owl_wise.webp" alt="">
+    <div><div class="tip-label">HOOTIE SAYS</div><div class="tip-text" id="g-tip-text"></div></div>
+  </div>
+  <div class="end" id="g-end" hidden></div>
+  <div class="status"><div id="g-status"></div><div id="g-info" class="info"></div></div>
+  <div class="bar">
+    <button id="g-new" class="plain">New</button>
+    <button id="g-undo" class="plain">Undo</button>
+    <span id="g-tools" class="tools"></span>
+    <button id="g-finish" class="gold" hidden>Finish</button>
+    <span class="grow"></span>
+    <button id="g-hootie" class="hootie" aria-label="Hootie's hint"><img src="img/owl_wise.webp" alt=""></button>
+  </div>
+  <div class="sheet" id="g-newsheet" hidden>
+    <div class="card-box">
+      <div class="box-title" id="g-newtitle">New deal</div>
+      <div id="g-newnote" class="stats"></div>
+      <div id="g-newchoices"></div>
+      <div id="g-dealask" hidden>
+        <input id="g-dealnum" class="num" type="number" inputmode="numeric" min="1">
+        <button class="gold wide" id="g-dealgo">Play this deal</button>
+      </div>
+      <button class="gold wide" id="g-newcancel">Keep playing</button>
+    </div>
+  </div>
+  <div class="sheet" id="g-won" hidden>
+    <div class="card-box">
+      <div class="banner-good" id="g-wontitle">You won! ★</div>
+      <div id="g-wonstats" class="stats"></div>
+      <button class="gold wide" id="g-again">New deal</button>
+    </div>
+  </div>
+  <div class="sheet" id="g-rules" hidden>
+    <div class="card-box rules">
+      <div class="box-title" id="g-rulestitle"></div>
+      <div id="g-rulesbody"></div>
+      <button class="gold wide" id="g-rulesclose">Back to the game</button>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="app.js?v=0.11.202612042315"></script>
+</body>
+</html>
