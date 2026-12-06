@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=0.20.202612061552">
+<link rel="stylesheet" href="style.css?v=0.20.202612061557">
 </head>
 <body>
 <!-- The Hub: every Mayhoo app, with the ones that run here first. -->
@@ -38,11 +38,9 @@
     <button id="update-go" class="gold">Update</button>
   </div>
 
-  <div class="section-row">
-    <h2 class="section">Play on this device</h2>
-    <button class="arrange" id="arrange" aria-label="Arrange your apps">⇅  Arrange</button>
-  </div>
+  <h2 class="section">Play on this device</h2>
   <div class="tiles" id="tiles-web"></div>
+  <div class="arrange-row"><button class="arrange" id="arrange" aria-label="Arrange your apps">⇅  Arrange</button></div>
 
   <div id="android-only" hidden>
     <h2 class="section">Only on Android</h2>
@@ -66,6 +64,7 @@
   </header>
   <div class="tagline menu-tag">Free games · No ads · Play offline</div>
   <div class="tiles games" id="m-tiles"></div>
+  <div class="arrange-row"><button class="arrange" id="m-arrange" aria-label="Arrange your games">⇅  Arrange</button></div>
   <div class="sheet" id="m-cal" hidden>
     <div class="card-box">
       <div class="box-title" id="m-caltitle">Daily HootDoku</div>
@@ -144,6 +143,6 @@
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
-<script type="module" src="app.js?v=0.20.202612061552"></script>
+<script type="module" src="app.js?v=0.20.202612061557"></script>
 </body>
 </html>
