@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=0.19.202612061524">
+<link rel="stylesheet" href="style.css?v=0.20.202612061532">
 </head>
 <body>
 <!-- The Hub: every Mayhoo app, with the ones that run here first. -->
@@ -24,6 +24,7 @@
       <div class="wordmark">mayhoo</div>
       <div class="tagline">Free games · No ads · Play offline</div>
     </div>
+    <button class="gear" id="h-gear" aria-label="Settings">⚙</button>
   </header>
 
   <div id="install" class="install" hidden>
@@ -37,7 +38,10 @@
     <button id="update-go" class="gold">Update</button>
   </div>
 
-  <h2 class="section">Play on this device</h2>
+  <div class="section-row">
+    <h2 class="section">Play on this device</h2>
+    <button class="arrange" id="arrange" aria-label="Arrange your apps">⇅  Arrange</button>
+  </div>
   <div class="tiles" id="tiles-web"></div>
 
   <div id="android-only" hidden>
@@ -58,6 +62,7 @@
   <header class="menu-head">
     <button class="back" id="m-back" aria-label="Back to the Hub"><img src="img/owl.svg" alt=""></button>
     <div class="menu-title" id="m-title"></div>
+    <button class="gear" id="m-gear" aria-label="Settings">⚙</button>
   </header>
   <div class="tagline menu-tag">Free games · No ads · Play offline</div>
   <div class="tiles games" id="m-tiles"></div>
@@ -122,6 +127,23 @@
   </div>
 </section>
 
-<script type="module" src="app.js?v=0.19.202612061524"></script>
+<!-- Settings (Android SettingsActivity): sound, Show tips again, updates. Opened by the gear on the Hub and every app menu. -->
+<div class="sheet fixed" id="settings" hidden>
+  <div class="card-box settings">
+    <div class="box-title">Settings</div>
+    <h3>Sound</h3>
+    <label class="check"><input type="checkbox" id="s-sound"> Sound effects (cards, owls, trains, water, wins)</label>
+    <div id="s-tipsbox">
+      <h3>Tips</h3>
+      <button class="plain wide" id="s-tips">Show tips again</button>
+    </div>
+    <h3>Updates</h3>
+    <button class="plain wide" id="s-check">Check for updates now</button>
+    <div class="s-note" id="s-checknote"></div>
+    <button class="gold wide" id="s-close">Close</button>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script type="module" src="app.js?v=0.20.202612061532"></script>
 </body>
 </html>
