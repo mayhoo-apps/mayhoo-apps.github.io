@@ -1,10 +1,26 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.mayhoo.puzzles",
-      "sha256_cert_fingerprints": ["13:DD:CA:15:DD:7A:BF:AD:0C:B2:95:90:04:0A:81:BC:94:E6:EC:C4:0C:57:F3:69:5A:D0:E4:0E:5B:70:83:91"]
+      "sha256_cert_fingerprints": [
+        "13:DD:CA:15:DD:7A:BF:AD:0C:B2:95:90:04:0A:81:BC:94:E6:EC:C4:0C:57:F3:69:5A:D0:E4:0E:5B:70:83:91"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mayhoo.words",
+      "sha256_cert_fingerprints": [
+        "13:DD:CA:15:DD:7A:BF:AD:0C:B2:95:90:04:0A:81:BC:94:E6:EC:C4:0C:57:F3:69:5A:D0:E4:0E:5B:70:83:91"
+      ]
     }
   }
 ]
