@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=0.11.202612061343">
+<link rel="stylesheet" href="style.css?v=0.11.202612061358">
 </head>
 <body>
 <!-- The Hub: every Mayhoo app, with the ones that run here first. -->
@@ -40,8 +40,11 @@
   <h2 class="section">Play on this device</h2>
   <div class="tiles" id="tiles-web"></div>
 
-  <h2 class="section">On Android for now</h2>
-  <div class="tiles" id="tiles-android"></div>
+  <div id="android-only" hidden>
+    <h2 class="section">Only on Android</h2>
+    <div class="tiles" id="tiles-android"></div>
+    <p class="android-link"><a href="https://mayhoo.com/#games">Get the Android apps</a></p>
+  </div>
 
   <footer class="hub-foot">
     <div id="version"></div>
@@ -119,6 +122,6 @@
   </div>
 </section>
 
-<script type="module" src="app.js?v=0.11.202612061343"></script>
+<script type="module" src="app.js?v=0.11.202612061358"></script>
 </body>
 </html>
