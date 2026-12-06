@@ -1,0 +1,1 @@
+import*as p from"./js/engine.js";let d="";onmessage=s=>{const{op:e,id:a,game:t,code:n,seed:o}=s.data,r=`${t}:${n}:${o}`;let i=null;(d!==r||e==="new")&&(i=p.numbersNew(t,n,o),d=r),e!=="load"&&postMessage(e==="new"?{id:a,p:JSON.parse(i)}:{id:a,hint:JSON.parse(p.numbersHint(s.data.board))})};

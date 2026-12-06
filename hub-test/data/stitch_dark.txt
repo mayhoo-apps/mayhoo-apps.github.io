@@ -1,0 +1,16 @@
+# Square pictures stitched on dark (navy) cloth: set name size (set 1 = B&W, stitched in white, or the hex after it). Duane 12/4: moons on cream, B&W star in yellow. From tools/stitch/dark_cloth.txt (Duane 12/4).
+2 cloud_with_rain 10
+1 cloud_with_rain 15
+2 cloud_with_rain 15
+2 cloud_with_rain 20
+2 crescent_moon 15
+4 crescent_moon 15
+3 crescent_moon 20
+2 light_bulb 15
+3 light_bulb 15
+2 light_bulb 20
+3 light_bulb 20
+4 light_bulb 20
+1 star 20 e8c21c
+2 star 20
+3 star 20

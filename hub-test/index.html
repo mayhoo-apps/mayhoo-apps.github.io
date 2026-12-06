@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Mayhoo</title>
+<meta name="description" content="Free games, no ads, play offline.">
+<meta name="theme-color" content="#1F2233">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mayhoo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=0.22.202612061628">
+<script>
+// The test hub (mayhoo.com/hub-test/) is the same build as mayhoo.com/hub/, with saves of its own: every
+// key it stores is kept as "test:" + key, so nothing played here touches the real Hub's games, streaks or
+// settings. Settings there can copy the real saves in (one way only) or start over.
+(function () {
+  if (!/\/hub-test(\/|$)/.test(location.pathname)) return;
+  window.MAYHOO_TEST = true;
+  document.title = 'Mayhoo Test';
+  var t = document.querySelector('meta[name="apple-mobile-web-app-title"]'); if (t) t.content = 'Mayhoo Test';
+  var P = 'test:', S = Storage.prototype, get = S.getItem, set = S.setItem, rm = S.removeItem, key = S.key;
+  var len = Object.getOwnPropertyDescriptor(S, 'length').get;
+  var mine = function (s) { return s === window.localStorage; };
+  var ownKeys = function (s) { var out = [], n = len.call(s); for (var i = 0; i < n; i++) { var k = key.call(s, i); if (k && k.indexOf(P) === 0) out.push(k.slice(P.length)); } return out; };
+  S.getItem = function (k) { return get.call(this, mine(this) ? P + k : k); };
+  S.setItem = function (k, v) { return set.call(this, mine(this) ? P + k : k, v); };
+  S.removeItem = function (k) { return rm.call(this, mine(this) ? P + k : k); };
+  S.key = function (i) { return mine(this) ? (ownKeys(this)[i] ?? null) : key.call(this, i); };
+  Object.defineProperty(S, 'length', { configurable: true, get: function () { return mine(this) ? ownKeys(this).length : len.call(this); } });
+  window.MAYHOO_TEST_SAVES = {
+    /** Copies every real Hub save into the test hub, replacing the test hub's own. */
+    copyFromHub: function () {
+      var s = window.localStorage, n = len.call(s), all = [];
+      for (var i = 0; i < n; i++) all.push(key.call(s, i));
+      all.forEach(function (k) { if (k.indexOf(P) === 0) rm.call(s, k); });
+      all.forEach(function (k) { if (k.indexOf(P) !== 0) set.call(s, P + k, get.call(s, k)); });
+    },
+    /** Clears the test hub's saves: first levels, first cards, no streaks. */
+    startOver: function () {
+      var s = window.localStorage, n = len.call(s), all = [];
+      for (var i = 0; i < n; i++) all.push(key.call(s, i));
+      all.forEach(function (k) { if (k.indexOf(P) === 0) rm.call(s, k); });
+    },
+  };
+})();
+</script>
+</head>
+<body>
+<!-- The Hub: every Mayhoo app, with the ones that run here first. -->
+<section id="hub" class="screen page">
+  <header class="hub-head">
+    <img class="hub-owl" src="img/owl.svg" alt="">
+    <div>
+      <div class="wordmark">mayhoo<span class="testbadge" id="testbadge" hidden>TEST</span></div>
+      <div class="tagline">Free games · No ads · Play offline</div>
+    </div>
+    <button class="gear" id="h-gear" aria-label="Settings">⚙</button>
+  </header>
+
+  <div id="install" class="install" hidden>
+    <b>Put Mayhoo on your Home Screen.</b>
+    Tap <span class="share-icon" aria-label="Share"></span> Share, then <b>Add to Home Screen</b>.
+    It opens like an app, works offline and updates itself.
+  </div>
+
+  <div id="update" class="update" hidden>
+    <span>A new version is ready.</span>
+    <button id="update-go" class="gold">Update</button>
+  </div>
+
+  <h2 class="section">Play on this device</h2>
+  <div class="tiles" id="tiles-web"></div>
+  <div class="arrange-row"><button class="arrange" id="arrange" aria-label="Arrange your apps">⇅  Arrange</button></div>
+
+  <div id="android-only" hidden>
+    <h2 class="section">Only on Android</h2>
+    <div class="tiles" id="tiles-android"></div>
+    <p class="android-link"><a href="https://mayhoo.com/#games">Get the Android apps</a></p>
+  </div>
+
+  <footer class="hub-foot">
+    <div id="version"></div>
+    <button id="check" class="plain">Check for updates</button>
+    <div id="check-note"></div>
+  </footer>
+</section>
+
+<!-- An app's menu: its games as tiles (only Solitaire so far). -->
+<section id="menu" class="screen page" hidden>
+  <header class="menu-head">
+    <button class="back" id="m-back" aria-label="Back to the Hub"><img src="img/owl.svg" alt=""></button>
+    <div class="menu-title" id="m-title"></div>
+    <button class="gear" id="m-gear" aria-label="Settings">⚙</button>
+  </header>
+  <div class="tagline menu-tag">Free games · No ads · Play offline</div>
+  <div class="tiles games" id="m-tiles"></div>
+  <div class="arrange-row"><button class="arrange" id="m-arrange" aria-label="Arrange your games">⇅  Arrange</button></div>
+  <div class="sheet" id="m-cal" hidden>
+    <div class="card-box">
+      <div class="box-title" id="m-caltitle">Daily HootDoku</div>
+      <div class="stats" id="m-calnote">Filled = solved that day · Ring = solved later · Tap a day to play it</div>
+      <div class="cal-head"><button class="plain" id="m-calprev">‹</button><div id="m-calmonth"></div><button class="plain" id="m-calnext">›</button></div>
+      <div class="cal" id="m-calgrid"></div>
+      <button class="gold wide" id="m-calclose">Close</button>
+    </div>
+  </div>
+</section>
+
+<!-- One game screen, shared by every game: title strip, table, Hootie and the buttons. -->
+<section id="game" class="screen game" hidden>
+  <div class="strip">
+    <button class="back" id="g-back" aria-label="Back to the menu">‹</button>
+    <div class="title" id="g-title"></div>
+    <button class="help" id="g-help" aria-label="How to play">?</button>
+  </div>
+  <div class="table" id="g-table"></div>
+  <div class="tip" id="g-tip" hidden>
+    <img src="img/owl_wise.webp" alt="">
+    <div><div class="tip-label">HOOTIE SAYS</div><div class="tip-text" id="g-tip-text"></div></div>
+  </div>
+  <div class="end" id="g-end" hidden></div>
+  <div class="status"><div id="g-status"></div><div id="g-info" class="info"></div></div>
+  <div class="bar">
+    <button id="g-new" class="plain">New</button>
+    <button id="g-undo" class="plain">Undo</button>
+    <span id="g-tools" class="tools"></span>
+    <button id="g-finish" class="gold" hidden>Finish</button>
+    <span class="grow"></span>
+    <button id="g-hootie" class="hootie" aria-label="Hootie's hint"><img src="img/owl_wise.webp" alt=""></button>
+  </div>
+  <div class="sheet" id="g-newsheet" hidden>
+    <div class="card-box">
+      <div class="box-title" id="g-newtitle">New deal</div>
+      <div id="g-newnote" class="stats"></div>
+      <div id="g-newchoices"></div>
+      <div id="g-dealask" hidden>
+        <input id="g-dealnum" class="num" type="number" inputmode="numeric" min="1">
+        <button class="gold wide" id="g-dealgo">Play this deal</button>
+      </div>
+      <button class="gold wide" id="g-newcancel">Keep playing</button>
+    </div>
+  </div>
+  <div class="sheet" id="g-won" hidden>
+    <div class="card-box">
+      <div class="banner-good" id="g-wontitle">You won! ★</div>
+      <div id="g-wonstats" class="stats"></div>
+      <button class="gold wide" id="g-again">New deal</button>
+    </div>
+  </div>
+  <div class="sheet" id="g-rules" hidden>
+    <div class="card-box rules">
+      <div class="box-title" id="g-rulestitle"></div>
+      <div id="g-rulesbody"></div>
+      <button class="gold wide" id="g-rulesclose">Back to the game</button>
+    </div>
+  </div>
+</section>
+
+<!-- Settings (Android SettingsActivity): sound, Show tips again, updates. Opened by the gear on the Hub and every app menu. -->
+<div class="sheet fixed" id="settings" hidden>
+  <div class="card-box settings">
+    <div class="box-title">Settings</div>
+    <h3>Sound</h3>
+    <label class="check"><input type="checkbox" id="s-sound"> Sound effects (cards, owls, trains, water, wins)</label>
+    <div id="s-tipsbox">
+      <h3>Tips</h3>
+      <button class="plain wide" id="s-tips">Show tips again</button>
+    </div>
+    <div id="s-testbox" hidden>
+      <h3>Test hub</h3>
+      <div class="s-note left">This copy is for trying changes before they reach mayhoo.com/hub/. It keeps its own saves.</div>
+      <button class="plain wide" id="s-copy">Copy my saves from the Hub</button>
+      <button class="plain wide" id="s-fresh">Start over</button>
+      <div class="s-note" id="s-testnote"></div>
+    </div>
+    <h3>Updates</h3>
+    <button class="plain wide" id="s-check">Check for updates now</button>
+    <div class="s-note" id="s-checknote"></div>
+    <button class="gold wide" id="s-close">Close</button>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script type="module" src="app.js?v=0.22.202612061628"></script>
+</body>
+</html>
