@@ -1,7 +1,7 @@
 // Keeps the whole Hub on the phone so it opens offline, and swaps in a new version after a push to
 // GitHub. Each build stamps VERSION, so a new push is a new sw.js; the phone notices it the next
 // time the app opens, downloads everything in the background, and the Hub shows "Update".
-const VERSION = '0.29.202612090006';
+const VERSION = '0.30.202612090105';
 // The test hub (mayhoo.com/hub-test/) runs the same files with caches of its own, so neither copy clears the other's.
 const PREFIX = self.registration.scope.includes('/hub-test/') ? 'mayhoo-hubtest-' : 'mayhoo-hub-';
 const CACHE = PREFIX + VERSION;
