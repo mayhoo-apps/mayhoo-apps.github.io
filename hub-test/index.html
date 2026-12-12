@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Mayhoo</title>
 <meta name="description" content="Free games, no ads, play offline.">
-<meta name="theme-color" content="#1F2233">
+<meta name="theme-color" content="#0B0C12">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=0.39.202612121601">
+<link rel="stylesheet" href="style.css?v=0.40.202612121630">
 <script>
 // The test hub (mayhoo.com/hub-test/) is the same build as mayhoo.com/hub/, with saves of its own: every
 // key it stores is kept as "test:" + key, so nothing played here touches the real Hub's games, streaks or
@@ -53,14 +53,12 @@
 <body>
 <!-- The Hub: every Mayhoo app, with the ones that run here first. -->
 <section id="hub" class="screen page">
-  <header class="hub-head">
-    <img class="hub-owl" src="img/owl.svg" alt="">
-    <div>
-      <div class="wordmark">mayhoo<span class="testbadge" id="testbadge" hidden>TEST</span></div>
-      <div class="tagline">Free games · No ads · Play offline</div>
-    </div>
-    <button class="gear" id="h-gear" aria-label="Settings">⚙</button>
+  <header class="topbar">
+    <div class="side"><img class="hub-owl" src="img/icon-192.png" alt=""><span class="wordmark">Mayhoo</span><span class="testbadge" id="testbadge" hidden>TEST</span></div>
+    <div class="side right"><button class="gear" id="h-gear" aria-label="Settings"><svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true"><defs><mask id="gearH"><rect width="30" height="30" fill="#fff"/><circle cx="15" cy="15" r="3.8" fill="#000"/></mask></defs><g fill="#fff" mask="url(#gearH)"><circle cx="15" cy="15" r="9"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(0 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(45 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(90 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(135 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(180 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(225 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(270 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(315 15 15)"/></g></svg></button></div>
   </header>
+  <div class="leadbox" id="h-lead"></div>
+  <div class="content">
 
   <div id="install" class="install" hidden>
     <b>Put Mayhoo on your Home Screen.</b>
@@ -70,36 +68,41 @@
 
   <div id="update" class="update" hidden>
     <span>A new version is ready.</span>
-    <button id="update-go" class="gold">Update</button>
+    <button id="update-go" class="act">Update</button>
   </div>
 
-  <h2 class="section">Play on this device</h2>
+  <div class="label">All apps · free, no ads, play offline</div>
   <div class="tiles" id="tiles-web"></div>
   <div class="arrange-row"><button class="arrange" id="arrange" aria-label="Arrange your apps">⇅  Arrange</button></div>
 
   <div id="android-only" hidden>
-    <h2 class="section">Only on Android</h2>
+    <div class="label">Only on Android</div>
     <div class="tiles" id="tiles-android"></div>
     <p class="android-link"><a href="https://mayhoo.com/#games">Get the Android apps</a></p>
   </div>
 
   <footer class="hub-foot">
     <div id="version"></div>
-    <button id="check" class="plain">Check for updates</button>
+    <button id="check" class="act">Check for updates</button>
     <div id="check-note"></div>
   </footer>
+  </div>
 </section>
 
-<!-- An app's menu: its games as tiles (only Solitaire so far). -->
+<!-- An app's menu (STYLE_GUIDE, Menus and pages): one game leads as the big picture, the rest are tiles. -->
 <section id="menu" class="screen page" hidden>
-  <header class="menu-head">
-    <button class="back" id="m-back" aria-label="Back to the Hub"><img src="img/owl.svg" alt=""></button>
+  <header class="topbar menu-head">
+    <div class="side"><button class="back" id="m-back" aria-label="Back to the Hub"><span class="disc"><i>‹</i><img src="img/icon-192.png" alt=""><img class="kowl" src="img/owl.svg" alt="">Hub</span></button></div>
     <div class="menu-title" id="m-title"></div>
-    <button class="gear" id="m-gear" aria-label="Settings">⚙</button>
+    <div class="side right"><button class="gear" id="m-gear" aria-label="Settings"><svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true"><defs><mask id="gearM"><rect width="30" height="30" fill="#fff"/><circle cx="15" cy="15" r="3.8" fill="#000"/></mask></defs><g fill="#fff" mask="url(#gearM)"><circle cx="15" cy="15" r="9"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(0 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(45 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(90 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(135 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(180 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(225 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(270 15 15)"/><rect x="12.84" y="2.6" width="4.32" height="7" rx=".7" transform="rotate(315 15 15)"/></g></svg></button></div>
   </header>
+  <div class="leadbox" id="m-lead"></div>
+  <div class="content">
   <div class="tagline menu-tag">Free games · No ads · Play offline</div>
+  <div class="label" id="m-all">All games</div>
   <div class="tiles games" id="m-tiles"></div>
   <div class="arrange-row"><button class="arrange" id="m-arrange" aria-label="Arrange your games">⇅  Arrange</button></div>
+  </div>
   <div class="sheet" id="m-cal" hidden>
     <div class="card-box">
       <div class="box-title" id="m-caltitle">Daily HootDoku</div>
@@ -161,30 +164,34 @@
   </div>
 </section>
 
-<!-- Settings (Android SettingsActivity): sound, Show tips again, updates. Opened by the gear on the Hub and every app menu. -->
-<div class="sheet fixed" id="settings" hidden>
-  <div class="card-box settings">
-    <div class="box-title">Settings</div>
+<!-- Settings (Android SettingsActivity): sound, Show tips again, updates, the other apps. Opened by the gear on the Hub and every app menu. -->
+<div class="settings" id="settings" hidden>
+  <div class="content">
+    <header class="set-head"><button class="set-back" id="s-close" aria-label="Back"><span>‹</span></button><div>Settings</div></header>
+    <div class="set-sub" id="s-version"></div>
     <h3>Sound</h3>
-    <label class="check"><input type="checkbox" id="s-sound"> Sound effects (cards, owls, trains, water, wins)</label>
+    <label class="swrow"><span>Sound effects<small>Cards, owls, trains, water, wins</small></span><input type="checkbox" class="sw" id="s-sound"></label>
     <div id="s-tipsbox">
       <h3>Tips</h3>
-      <button class="plain wide" id="s-tips">Show tips again</button>
-    </div>
-    <div id="s-testbox" hidden>
-      <h3>Test hub</h3>
-      <div class="s-note left">This copy is for trying changes before they reach mayhoo.com/hub/. It keeps its own saves.</div>
-      <button class="plain wide" id="s-copy">Copy my saves from the Hub</button>
-      <button class="plain wide" id="s-fresh">Start over</button>
-      <div class="s-note" id="s-testnote"></div>
+      <button class="act row" id="s-tips">Show tips again</button>
     </div>
     <h3>Updates</h3>
-    <button class="plain wide" id="s-check">Check for updates now</button>
+    <button class="act row" id="s-check">Check for updates now</button>
     <div class="s-note" id="s-checknote"></div>
-    <button class="gold wide" id="s-close">Close</button>
+    <div id="s-testbox" hidden>
+      <h3>Test hub</h3>
+      <div class="s-note">This copy is for trying changes before they reach mayhoo.com/hub/. It keeps its own saves.</div>
+      <button class="act row" id="s-copy">Copy my saves from the Hub</button>
+      <button class="act row" id="s-fresh">Start over</button>
+      <div class="s-note" id="s-testnote"></div>
+    </div>
+    <div id="s-otherbox">
+      <h3>Our other games</h3>
+      <div class="others" id="s-others"></div>
+    </div>
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
-<script type="module" src="app.js?v=0.39.202612121601"></script>
+<script type="module" src="app.js?v=0.40.202612121630"></script>
 </body>
 </html>
