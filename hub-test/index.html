@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=0.35.202612111109">
+<link rel="stylesheet" href="style.css?v=0.36.202612121229">
 <script>
 // The test hub (mayhoo.com/hub-test/) is the same build as mayhoo.com/hub/, with saves of its own: every
 // key it stores is kept as "test:" + key, so nothing played here touches the real Hub's games, streaks or
@@ -115,7 +115,8 @@
 <section id="game" class="screen game" hidden>
   <div class="strip">
     <button class="back" id="g-back" aria-label="Back to the menu">‹</button>
-    <div class="title" id="g-title"></div>
+    <div class="title"><span id="g-title"></span></div>
+    <button id="g-hootie" class="hootie" aria-label="Hootie's hint"><img src="img/owl_wise.webp" alt=""></button>
     <button class="help" id="g-help" aria-label="How to play">?</button>
   </div>
   <div class="table" id="g-table"></div>
@@ -131,7 +132,6 @@
     <span id="g-tools" class="tools"></span>
     <button id="g-finish" class="gold" hidden>Finish</button>
     <span class="grow"></span>
-    <button id="g-hootie" class="hootie" aria-label="Hootie's hint"><img src="img/owl_wise.webp" alt=""></button>
   </div>
   <div class="sheet" id="g-newsheet" hidden>
     <div class="card-box">
@@ -185,6 +185,6 @@
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
-<script type="module" src="app.js?v=0.35.202612111109"></script>
+<script type="module" src="app.js?v=0.36.202612121229"></script>
 </body>
 </html>
