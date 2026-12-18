@@ -100,7 +100,7 @@ messy
 spasm
 forty
 direr
-booze
+hippo
 bowel
 radar
 risen
@@ -257,7 +257,7 @@ snoop
 yield
 madly
 noisy
-opium
+bongo
 older
 hilly
 woody
@@ -649,7 +649,7 @@ alloy
 valor
 spool
 sigma
-cigar
+lasso
 bingo
 leper
 weedy
@@ -975,7 +975,7 @@ lunar
 gonna
 pence
 rider
-vodka
+gumbo
 grave
 query
 queen
@@ -1269,7 +1269,7 @@ shelf
 flair
 hurry
 revel
-tipsy
+comfy
 leash
 joint
 where
@@ -1575,7 +1575,7 @@ tinny
 ocean
 email
 papal
-drunk
+jazzy
 skulk
 patch
 rouge
@@ -2044,7 +2044,7 @@ eater
 gnome
 pause
 woman
-lager
+taffy
 stool
 foyer
 slash

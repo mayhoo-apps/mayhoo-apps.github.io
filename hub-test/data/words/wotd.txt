@@ -42,7 +42,7 @@ paprika	noun	puh-PREE-kuh	A red spice made from dried, ground sweet peppers.	Spr
 vivid	adjective	VIV-id	Very bright, strong or clear.	The painting uses vivid colors.	I have a vivid memory of that day.
 genre	noun	ZHAHN-ruh	A kind or category of art, music or writing.	Mystery is her favorite genre.	The band mixes several genres.
 humble	adjective	HUM-bul	Not proud; modest. Also simple and plain.	She stayed humble after winning.	They grew up in a humble little house.
-bouquet	noun	boo-KAY	A bunch of flowers arranged together; also the smell of a wine.	He brought a bouquet of tulips.	The bride tossed her bouquet.
+bouquet	noun	boo-KAY	A bunch of flowers arranged together; also a pleasant smell.	He brought a bouquet of tulips.	The bride tossed her bouquet.
 linger	verb	LING-ger	To stay longer than needed, often because you don't want to leave.	We lingered over coffee after dinner.	The smell of cookies lingered in the kitchen.
 hibernate	verb	HY-ber-nayt	To spend the winter in a deep sleep.	Bears hibernate in caves.	I want to hibernate until spring.
 zealous	adjective	ZEL-us	Full of strong energy and eagerness for a cause or goal.	The zealous fan painted his face.	She is zealous about recycling.
