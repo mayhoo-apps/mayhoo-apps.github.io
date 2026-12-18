@@ -18,18 +18,18 @@ cache	noun	KASH	A hidden store of things, or a place where a computer keeps data
 diligent	adjective	DIL-ih-jent	Showing steady, careful effort.	A diligent student checks her work.	He was diligent about watering the garden.
 facade	noun	fuh-SAHD	The front of a building; also a false outward show.	The facade of the library is red brick.	Her smile was a facade hiding her nerves.
 tranquil	adjective	TRANG-kwil	Calm and peaceful.	The lake was tranquil at dawn.	Soft music made the room feel tranquil.
-marzipan	noun	MAR-zih-pan	A sweet paste of ground almonds and sugar.	The cake was covered in marzipan.	Marzipan fruits are a holiday treat.
-wreath	noun	REETH	A ring of leaves or flowers, often hung on a door.	A holly wreath hung on the door.	They laid a wreath at the memorial.
-reindeer	noun	RAIN-deer	A deer of cold northern lands, with large antlers.	Reindeer pull the sleigh in the story.	Both male and female reindeer grow antlers.
-jovial	adjective	JOH-vee-ul	Cheerful and friendly.	Santa is famously jovial.	The jovial waiter told us jokes.
-pajamas	noun	puh-JAH-muz	Loose clothes worn to sleep.	The kids opened presents in pajamas.	He wore pajamas all Saturday.
+cumin	noun	KYOO-min	A warm, earthy spice made from the seeds of a small plant.	Add a pinch of cumin to the chili.	Cumin is common in Mexican and Indian food.
+jubilant	adjective	JOO-bih-lunt	Full of joy, especially after a success.	The jubilant fans cheered all the way home.	She was jubilant when she passed the test.
+almond	noun	AH-mund	An oval nut with a thin brown skin.	He snacked on a handful of almonds.	Almond milk is made from ground almonds.
+resilient	adjective	rih-ZIL-yent	Able to recover quickly from trouble or change.	Children can be remarkably resilient.	The resilient plant came back after the frost.
+anemone	noun	uh-NEM-uh-nee	A flower with bright petals, or a sea animal that looks like one.	A sea anemone waved its arms in the tide pool.	She planted purple anemones by the steps.
 banter	noun	BAN-ter	Friendly, playful teasing talk.	The coaches traded banter before the game.	Their easy banter made the trip fun.
 debris	noun	duh-BREE	Scattered pieces of something broken or left behind.	The storm left debris all over the yard.	Crews cleared debris from the road.
 ponder	verb	PON-der	To think about something carefully.	She pondered the question for a moment.	He pondered whether to take the job.
 chameleon	noun	kuh-MEEL-yun	A lizard that can change color; also a person who changes to fit in.	The chameleon turned green on the leaf.	He's a chameleon at parties, fitting in anywhere.
 lavish	adjective	LAV-ish	Rich, generous or very fancy.	They threw a lavish birthday party.	The hotel lobby was lavish, with gold trim.
-jubilee	noun	JOO-buh-lee	A special anniversary or celebration.	The town held a jubilee for its hundredth year.	The queen's jubilee had a parade.
-usher	verb	USH-er	To guide someone to a place.	He ushered the guests to their seats.	The new year was ushered in with fireworks.
+salmon	noun	SAM-un	A large fish with pink flesh, popular as food.	We grilled salmon for dinner.	Salmon swim upstream to lay their eggs.
+eclectic	adjective	ih-KLEK-tik	Drawn from many different sources or styles.	He has an eclectic taste in music.	The café has eclectic, mismatched chairs.
 mischief	noun	MIS-chif	Playful behavior that causes small trouble.	The puppy was full of mischief.	The kids got into mischief while we cooked.
 brevity	noun	BREV-ih-tee	The quality of being short or brief.	The speech was praised for its brevity.	Brevity helps a text message.
 quiche	noun	KEESH	A baked pie with a filling of eggs, cheese and often vegetables or meat.	We had spinach quiche for brunch.	Quiche is good warm or cold.
@@ -82,7 +82,7 @@ ballad	noun	BAL-ud	A slow song or poem that tells a story.	The band ended with a
 yacht	noun	YOT	A large boat used for pleasure or racing.	A white yacht sailed into the harbor.	They rented a yacht for the day.
 scrumptious	adjective	SKRUMP-shus	Extremely tasty.	The peach cobbler was scrumptious.	What a scrumptious smell!
 coyote	noun	ky-OH-tee	A wild animal like a small wolf, found across North America.	We heard a coyote howl at night.	A coyote trotted across the field.
-resilient	adjective	rih-ZIL-yent	Able to recover quickly from trouble or change.	Children can be remarkably resilient.	The resilient plant came back after the frost.
+jovial	adjective	JOH-vee-ul	Cheerful and friendly.	Santa is famously jovial.	The jovial waiter told us jokes.
 ubiquitous	adjective	yoo-BIK-wih-tus	Seeming to be everywhere at once.	Phones are ubiquitous these days.	Coffee shops are ubiquitous downtown.
 knead	verb	NEED	To press and fold dough with your hands.	Knead the dough for ten minutes.	She kneaded the clay until it was soft.
 gingerly	adverb	JIN-jer-lee	In a careful, cautious way.	He stepped gingerly across the ice.	She held the kitten gingerly.
@@ -226,7 +226,7 @@ inertia	noun	in-UR-shuh	The tendency to keep doing what you are doing, or to sta
 jicama	noun	HEE-kuh-muh	A crunchy, sweet root vegetable eaten raw or cooked.	Jicama sticks are good with lime.	She added jicama to the slaw.
 zinnia	noun	ZIN-ee-uh	A bright garden flower that comes in many colors.	Zinnias bloomed all summer.	Butterflies love the zinnias.
 lackadaisical	adjective	lak-uh-DAY-zih-kul	Lacking energy or care; lazy.	His lackadaisical effort cost the team.	She was lackadaisical about chores.
-cumin	noun	KYOO-min	A warm, earthy spice made from the seeds of a small plant.	Add a pinch of cumin to the chili.	Cumin is common in Mexican and Indian food.
+marzipan	noun	MAR-zih-pan	A sweet paste of ground almonds and sugar.	The cake was covered in marzipan.	Marzipan fruits are a holiday treat.
 nomad	noun	NOH-mad	A person who moves from place to place without a fixed home.	Desert nomads travel with camels.	He's a digital nomad, working from anywhere.
 onomatopoeia	noun	on-uh-mat-uh-PEE-uh	A word that sounds like what it means, like buzz or sizzle.	"Splash" is onomatopoeia.	Comic books love onomatopoeia like "pow".
 parfait	noun	par-FAY	A layered dessert of fruit, yogurt or cream and granola.	I had a strawberry parfait for breakfast.	The parfait came in a tall glass.
@@ -257,7 +257,7 @@ quench	verb	KWENCH	To satisfy thirst, or to put out a fire.	Cold water quenched 
 raucous	adjective	RAW-kus	Loud and rowdy.	The raucous crowd cheered.	Raucous crows woke us up.
 schnauzer	noun	SHNOU-zer	A dog breed with a bearded face and wiry coat.	Our neighbor's schnauzer barks at the mail carrier.	The schnauzer has bushy eyebrows.
 tsunami	noun	soo-NAH-mee	A huge sea wave caused by an earthquake or landslide.	The tsunami warning sent people uphill.	A tsunami can cross a whole ocean.
-eclectic	adjective	ih-KLEK-tik	Drawn from many different sources or styles.	He has an eclectic taste in music.	The café has eclectic, mismatched chairs.
+usher	verb	USH-er	To guide someone to a place.	He ushered the guests to their seats.	The new year was ushered in with fireworks.
 vintage	adjective	VIN-tij	Old and of high quality, from a past era.	She drives a vintage car.	The shop sells vintage dresses.
 wrought	adjective	RAWT	Shaped by hammering, as in wrought iron; also made or caused.	The gate is wrought iron.	The storm wrought havoc on the town.
 yonder	adverb	YON-der	Over there, at a distance.	The barn is just yonder.	Look yonder at the hills.
@@ -284,7 +284,7 @@ sauerkraut	noun	SOUR-krout	Chopped cabbage that has been fermented until sour.	H
 tuxedo	noun	tuk-SEE-doh	A man's formal suit, usually black.	He rented a tuxedo for the prom.	The penguin looks like it's wearing a tuxedo.
 undulate	verb	UN-juh-layt	To move in smooth waves.	The wheat undulated in the wind.	The snake undulated across the sand.
 veranda	noun	vuh-RAN-duh	A roofed porch along the outside of a house.	We sipped lemonade on the veranda.	The veranda wraps around the house.
-jubilant	adjective	JOO-bih-lunt	Full of joy, especially after a success.	The jubilant fans cheered all the way home.	She was jubilant when she passed the test.
+wreath	noun	REETH	A ring of leaves or flowers, often hung on a door.	A holly wreath hung on the door.	They laid a wreath at the memorial.
 yoga	noun	YOH-guh	Exercise of stretches, poses and breathing.	She does yoga every morning.	Yoga helps my back.
 zucchini	noun	zoo-KEE-nee	A long green summer squash.	The garden gave us too much zucchini.	Zucchini bread is a sweet treat.
 arduous	adjective	AR-joo-us	Hard and tiring.	The hike up the mountain was arduous.	Moving is an arduous job.
@@ -321,13 +321,13 @@ fondue	noun	fon-DOO	Melted cheese or chocolate for dipping food into.	We dipped 
 glacier	noun	GLAY-sher	A huge, slow-moving mass of ice.	The glacier carved the valley.	We hiked to the edge of the glacier.
 hologram	noun	HOL-uh-gram	A 3D image made with light.	The card has a shiny hologram.	The museum showed a dinosaur hologram.
 avid	adjective	AV-id	Very eager and enthusiastic.	He is an avid reader.	She's an avid fan of college football.
-salmon	noun	SAM-un	A large fish with pink flesh, popular as food.	We grilled salmon for dinner.	Salmon swim upstream to lay their eggs.
+jubilee	noun	JOO-buh-lee	A special anniversary or celebration.	The town held a jubilee for its hundredth year.	The queen's jubilee had a parade.
 koala	noun	koh-AH-luh	A tree-living animal from Australia that eats eucalyptus leaves.	The koala slept in the branch.	Koalas sleep up to twenty hours a day.
 lullaby	noun	LUL-uh-by	A soft song to help a child sleep.	She sang a lullaby to the baby.	The rain was like a lullaby.
 moxie	noun	MOK-see	Courage and energy; nerve.	It took moxie to sing on stage.	She showed real moxie in the interview.
 nectarine	noun	nek-tuh-REEN	A smooth-skinned fruit like a peach.	The nectarine was juicy and sweet.	She sliced nectarines into the salad.
 origami	noun	or-ih-GAH-mee	The art of folding paper into shapes.	He folded an origami crane.	Origami takes patience.
-anemone	noun	uh-NEM-uh-nee	A flower with bright petals, or a sea animal that looks like one.	A sea anemone waved its arms in the tide pool.	She planted purple anemones by the steps.
+pajamas	noun	puh-JAH-muz	Loose clothes worn to sleep.	The kids opened presents in pajamas.	He wore pajamas all Saturday.
 quokka	noun	KWOK-uh	A small Australian animal that looks like it is smiling.	The quokka hopped up to the tourists.	Quokkas are famous for their smiles.
 raccoon	noun	ra-KOON	A furry animal with a striped tail and a black mask.	A raccoon tipped over the trash can.	Raccoons wash their food in water.
 gargoyle	noun	GAR-goyl	A carved stone creature on a building, often a rain spout.	A gargoyle watched from the cathedral roof.	Rain poured from the gargoyle's mouth.
@@ -354,7 +354,7 @@ narwhal	noun	NAR-wul	An Arctic whale with one long spiral tusk.	The narwhal's tu
 octopus	noun	OK-tuh-pus	A sea animal with eight arms.	The octopus changed color.	An octopus can squeeze through tiny gaps.
 pelican	noun	PEL-ih-kun	A large seabird with a pouch under its bill.	A pelican dove for fish.	Pelicans glided over the pier.
 quesadilla	noun	kay-suh-DEE-yuh	A tortilla filled with cheese and folded, then grilled.	I made a quesadilla for lunch.	Add peppers to your quesadilla.
-almond	noun	AH-mund	An oval nut with a thin brown skin.	He snacked on a handful of almonds.	Almond milk is made from ground almonds.
+reindeer	noun	RAIN-deer	A deer of cold northern lands, with large antlers.	Reindeer pull the sleigh in the story.	Both male and female reindeer grow antlers.
 snorkel	noun	SNOR-kul	A breathing tube for swimming face down.	She saw a turtle while using a snorkel.	Bite gently on the snorkel.
 gratitude	noun	GRAT-ih-tood	A feeling of being thankful.	She wrote notes of gratitude to her teachers.	Gratitude makes a hard day easier.
 pecan	noun	pih-KAHN	A sweet, oily nut from a tall tree in the hickory family.	Grandma makes pecan pie every Thanksgiving.	Toasted pecans are great on salad.
