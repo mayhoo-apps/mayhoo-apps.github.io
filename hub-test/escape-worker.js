@@ -1,1 +1,1 @@
-import*as o from"./js/engine.js";onmessage=a=>{const{n:e,seed:s}=a.data;postMessage({n:e,seed:s,lot:JSON.parse(o.escapeGen(e,s))})};
+import*as t from"./js/engine.js";onmessage=e=>{if(e.data.pick){const{pick:d,game:o,size:i,day:p,tier:n}=e.data;postMessage({pick:d,seed:t.dailySeed(o,i,p,n)});return}const{n:s,seed:a}=e.data;postMessage({n:s,seed:a,lot:JSON.parse(t.escapeGen(s,a))})};
